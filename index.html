@@ -118,6 +118,17 @@ footer a{color:#cdd7ee;text-decoration:none}
   .band{padding:36px}
   section{padding-block:72px}
 }
+/* login (added) */
+.links .btn-login{background:transparent;border:1px solid rgba(255,255,255,.35)}
+.login-box{max-inline-size:440px;margin-inline:auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:0 20px 50px rgba(15,27,45,.06)}
+.login-box label{display:block;font-weight:600;font-size:14px;margin-block:14px 6px}
+.login-box input{inline-size:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.login-box .btn{inline-size:100%;justify-content:center;margin-block-start:22px;border:0;cursor:not-allowed;opacity:.75;font-family:inherit}
+.login-box .note{color:var(--muted);font-size:13.5px;text-align:center;margin:14px 0 0}
+.logon-alt{margin-block-start:22px;padding-block-start:18px;border-block-start:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px}
+.logon-alt span{display:block;margin-block-end:10px}
+.login-box .logon-alt .btn-logon{display:inline-flex;inline-size:auto;margin:0;cursor:pointer;opacity:1;background:transparent;color:var(--ink);border:1px solid var(--line);padding:10px 22px;border-radius:999px;text-decoration:none;font-weight:600}
+.logon-alt small{display:block;margin-block-start:8px;font-size:12.5px}
 </style>
 </head>
 <body>
@@ -133,6 +144,7 @@ footer a{color:#cdd7ee;text-decoration:none}
       <a href="#features">Features</a>
       <a href="#offerings">Offerings</a>
       <a href="#why">Why LaunchPad</a>
+      <a class="btn btn-login" href="#login">Log in</a>
       <a class="btn btn-primary" href="https://demo.s4bolt.com">Try the demo</a>
     </nav>
   </div>
@@ -252,6 +264,24 @@ footer a{color:#cdd7ee;text-decoration:none}
   </div>
 </section>
 
+<section id="login">
+  <div class="wrap">
+    <div class="head"><div class="kicker">Customer login</div><h2>Log in to LaunchPad</h2><p>For customers with a LaunchPad account.</p></div>
+    <!-- Production sign-in (prod address) is not live yet: this form goes nowhere until it is connected. -->
+    <form class="login-box" action="#login" autocomplete="on">
+      <label for="lp-user">User ID</label>
+      <input id="lp-user" name="username" type="text" autocomplete="username">
+      <label for="lp-pass">Password</label>
+      <input id="lp-pass" name="password" type="password" autocomplete="current-password">
+      <button class="btn btn-primary" type="button" disabled>Log in</button>
+      <p class="note">Customer login is coming soon. Until then, use the demo.</p>
+      <div class="logon-alt"><span>Already set up on the production service?</span>
+        <a class="btn btn-logon" href="https://prod.s4bolt.com">Logon &rarr;</a>
+        <small>Opens the production sign-in page (going live soon).</small></div>
+    </form>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <div class="band">
@@ -268,7 +298,7 @@ footer a{color:#cdd7ee;text-decoration:none}
       <strong style="color:#fff">LaunchPad</strong><br>Implementation accelerator for SAP S/4HANA Cloud, Public Edition.
       <p class="fine">The demo uses synthetic data only. SAP and S/4HANA are trademarks or registered trademarks of SAP SE in Germany and other countries. LaunchPad is an independent product and is not affiliated with or endorsed by SAP SE.</p>
     </div>
-    <div><a href="https://demo.s4bolt.com">Demo</a> &nbsp;&middot;&nbsp; <a href="mailto:hello@s4bolt.com">Contact</a><br><span>&copy; 2026 LaunchPad</span></div>
+    <div><a href="https://demo.s4bolt.com">Demo</a> &nbsp;&middot;&nbsp; <a href="mailto:info@s4bolt.com">Contact</a><br><span>&copy; 2026 LaunchPad</span></div>
   </div>
 </footer>
 </body>
